@@ -1,0 +1,1480 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>レゴランド・ジャパン</title>
+
+        <link rel="stylesheet" href="scss/index.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Anton&family=Dancing+Script:wght@400..700&family=DotGothic16&family=Hina+Mincho&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kaisei+Opti&family=Kiwi+Maru&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&family=Noto+Serif+JP:wght@200..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Shippori+Mincho:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;900&family=Zen+Maru+Gothic:wght@700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+        />
+        <link
+            rel="stylesheet"
+            type="text/css"
+            href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"
+        />
+        <script>
+            (function (d) {
+                var config = {
+                        kitId: "pjn0xxh",
+                        scriptTimeout: 3000,
+                        async: true,
+                    },
+                    h = d.documentElement,
+                    t = setTimeout(function () {
+                        h.className =
+                            h.className.replace(/\bwf-loading\b/g, "") +
+                            " wf-inactive";
+                    }, config.scriptTimeout),
+                    tk = d.createElement("script"),
+                    f = false,
+                    s = d.getElementsByTagName("script")[0],
+                    a;
+                h.className += " wf-loading";
+                tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+                tk.async = true;
+                tk.onload = tk.onreadystatechange = function () {
+                    a = this.readyState;
+                    if (f || (a && a != "complete" && a != "loaded")) return;
+                    f = true;
+                    clearTimeout(t);
+                    try {
+                        Typekit.load(config);
+                    } catch (e) {}
+                };
+                s.parentNode.insertBefore(tk, s);
+            })(document);
+        </script>
+    </head>
+    <body>
+        <header class="header">
+            <div class="header__container">
+                <h1 class="header__logo">
+                    <a href="index.html"
+                        ><img
+                            src="./common/img/logo/logo.png"
+                            alt="レゴランドのロゴ"
+                    /></a>
+                </h1>
+                <div class="openbtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <nav id="g-nav">
+                    <div class="menu-bg menu-bg-left"></div>
+                    <div class="menu-bg menu-bg-right"></div>
+
+                    <div class="menu-content">
+                        <div class="menu-reserve">
+                            <p>予約・空き情報</p>
+                            <div class="menu-reserve-btn">
+                                <a href="#"><p>チケット購入</p></a>
+                                <a href="#"><p>ホテル予約</p></a>
+                            </div>
+                        </div>
+                        <ul class="accordion-area">
+                            <li>
+                                <section>
+                                    <h3 class="accordion-title">
+                                        レゴランド・ジャパン
+                                    </h3>
+                                    <div class="accordion-box">
+                                        <p>パークマップ</p>
+                                        <p>アトラクション</p>
+                                        <p>レストラン</p>
+                                        <p>ショップ</p>
+                                        <p>ワークショップ</p>
+                                    </div>
+                                </section>
+                            </li>
+                            <li>
+                                <section>
+                                    <h3 class="accordion-title">
+                                        シーライフ名古屋
+                                    </h3>
+                                    <div class="accordion-box">
+                                        <p>みどころ紹介</p>
+                                        <p>いきもの図鑑</p>
+                                        <p>シーライフのレンジャー紹介</p>
+                                        <p>ショップ・グッズ</p>
+                                        <p>ショー・イベント</p>
+                                    </div>
+                                </section>
+                            </li>
+                            <li>
+                                <section>
+                                    <h3 class="accordion-title">
+                                        レゴランド・ジャパン・ホテル
+                                    </h3>
+                                    <div class="accordion-box">
+                                        <p>宿泊プラン</p>
+                                        <p>客室のご案内</p>
+                                        <p>ホテルのご紹介</p>
+                                        <p>レストラン</p>
+                                        <p>ショップ</p>
+                                    </div>
+                                </section>
+                            </li>
+                            <li>
+                                <section>
+                                    <h3 class="accordion-title">
+                                        レゴランド・ジャパンを楽しむ
+                                    </h3>
+                                    <div class="accordion-box">
+                                        <p>おすすめコース</p>
+                                        <p>バースデー体験</p>
+                                        <p>キャラクター紹介</p>
+                                    </div>
+                                </section>
+                            </li>
+                            <li>
+                                <section>
+                                    <h3 class="accordion-title">
+                                        サービスガイド
+                                    </h3>
+                                    <div class="accordion-box">
+                                        <p>公式モバイルアプリ</p>
+                                        <p>便利なサービス</p>
+                                        <p>アクション利用基準</p>
+                                        <p>障害のあるお客様へ</p>
+                                    </div>
+                                </section>
+                            </li>
+                            <li>
+                                <section>
+                                    <a>
+                                        <h3 class="accordion-title">
+                                            お知らせ
+                                        </h3>
+                                    </a>
+                                </section>
+                            </li>
+                            <li>
+                                <section>
+                                    <a>
+                                        <h3 class="accordion-title">
+                                            アクセス
+                                        </h3>
+                                    </a>
+                                </section>
+                            </li>
+                        </ul>
+                        <div class="menu-banner">
+                            <a href="#"
+                                ><img
+                                    src="./common/img/banner/banner01.png"
+                                    alt=""
+                            /></a>
+                            <a href="https://www.legoland.jp/"
+                                ><img
+                                    src="./common/img/banner/banner02.png"
+                                    alt=""
+                            /></a>
+                        </div>
+                        <div class="menu-sns">
+                            <a href="#"
+                                ><img src="./common/img/sns/youtube.svg" alt=""
+                            /></a>
+                            <a href="#"
+                                ><img
+                                    src="./common/img/sns/instagram.svg"
+                                    alt=""
+                            /></a>
+                            <a href="#"
+                                ><img
+                                    src="./common/img/sns/facebook.svg"
+                                    alt=""
+                            /></a>
+                            <a href="#"
+                                ><img src="./common/img/sns/x.svg" alt=""
+                            /></a>
+                        </div>
+                        <div class="menu-service">
+                            <a href="#">よくある質問</a>
+                            <a href="#">お問い合わせはこちら</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+            <div id="js-overlay" class="overlay"></div>
+        </header>
+
+        <main>
+            <section class="section1" id="section1">
+                <div class="fv-inner">
+                    <img src="./img/fv/circle.svg" />
+                </div>
+                <div class="fv-title">
+                    <h1>さあ！想像のその先へ！</h1>
+                    <h2>BUILD YOUR</h2>
+                    <h2>DREAMS.</h2>
+                </div>
+                <div class="fv-character">
+                    <img
+                        src="./img/fv/character.svg"
+                        alt="レゴランドのキャラクター"
+                    />
+                </div>
+                <div class="fv-scroll">
+                    <a href="#section2">
+                        <img src="./img/fv/scroll.svg" alt="スクロールボタン" />
+                        <span class="fv-scroll__arrow"></span
+                    ></a>
+                </div>
+                <div class="fv-right">
+                    <div class="fv-right__bg layer-1"></div>
+                    <div class="fv-right__bg layer-2"></div>
+                </div>
+            </section>
+            <section class="section2" id="section2">
+                <div class="bg-container">
+                    <img src="./img/section2/section2-bg--1.svg" alt="" />
+                </div>
+
+                <div class="section2-contents">
+                    <div class="section2-bg-elements">
+                        <div class="diagonal-bar-set set-1 js-fade-item">
+                            <div class="bar-body">
+                                <img
+                                    src="./common/img/block/block-red.svg"
+                                    alt=""
+                                    class="bar-label"
+                                />
+                            </div>
+                        </div>
+                        <div class="diagonal-bar-set set-2 js-fade-item">
+                            <div class="bar-body">
+                                <img
+                                    src="./common/img/block/block-blue.svg"
+                                    alt=""
+                                    class="bar-label"
+                                />
+                            </div>
+                        </div>
+                        <div class="diagonal-bar-set set-3 js-fade-item">
+                            <div class="bar-body"></div>
+                        </div>
+                        <div class="diagonal-bar-set set-4 js-fade-item">
+                            <div class="bar-body"></div>
+                        </div>
+                        <div class="diagonal-bar-set set-5 js-fade-item">
+                            <div class="bar-body">
+                                <img
+                                    src="./common/img/block/block-red.svg"
+                                    alt=""
+                                    class="bar-label"
+                                />
+                            </div>
+                        </div>
+                        <div class="diagonal-bar-set set-6 js-fade-item">
+                            <div class="bar-body"></div>
+                        </div>
+                        <div class="diagonal-bar-set set-7 js-fade-item">
+                            <div class="bar-body">
+                                <img
+                                    src="./common/img/block/block-blue.svg"
+                                    alt=""
+                                    class="bar-label"
+                                />
+                            </div>
+                        </div>
+                        <div class="diagonal-bar-set set-8 js-fade-item">
+                            <div class="bar-body"></div>
+                        </div>
+                    </div>
+
+                    <div class="section2-contents__left">
+                        <div class="section2-contents__left__container">
+                            <img
+                                src="./img/section2/section2-right--1.png"
+                                alt=""
+                                class="js-fade-item"
+                            />
+                            <img
+                                src="./img/section2/section2-right--2.png"
+                                alt=""
+                                class="js-fade-item"
+                            />
+                            <img
+                                src="./img/section2/section2-right--3.png"
+                                alt=""
+                                class="js-fade-item"
+                            />
+                            <img
+                                src="./img/section2/section2-right--4.png"
+                                alt=""
+                                class="js-fade-item"
+                            />
+                        </div>
+                    </div>
+                    <div class="section2-contents__right js-fade-item">
+                        <h3 class="en">LEGOLAND JAPAN</h3>
+                        <p>
+                            何百万個ものレゴブロックでつくられた巨大な街や、<br />
+                            空飛ぶ乗り物、海の仲間たちを<span class="red"
+                                >みて</span
+                            >発見しよう。<br />
+                            キミの好奇心がグングン膨らむよ！<br /><br />
+                            アトラクションに乗ってドキドキを、<br />
+                            体ぜんぶで<span class="red">さわって</span
+                            >感じよう。<br />
+                            水しぶきや風を浴びて、<br />
+                            レゴの世界を思いっきり楽しもう！<br /><br />
+                            キミの頭の中にある「すごい！」アイデアを、<br />
+                            色とりどりのブロックを使って自由に<span class="red"
+                                >くみたてて</span
+                            >みよう。<br />
+                            作品が完成した瞬間、キミはもう立派なレゴビルダーだ！<br /><br />
+                            <span class="copy"
+                                >みて、<br />さわって、<br />くみたてる。</span
+                            ><br /><br />
+                            ここでは、キミが思い描く最高の楽しさが待っているよ！
+                        </p>
+                        <div class="section2-btn">
+                            <p>レゴランドの楽しみ方</p>
+                            <div class="section2-btn__arrow"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="section3">
+                <div class="section3__joint-red">
+                    <img src="./img/section3/section3-bg--1.svg" alt="" />
+                </div>
+
+                <div class="section3__pattern-full-layer1"></div>
+                <div class="section3__pattern-full-layer2"></div>
+
+                <div class="section3__joint-yellow-group">
+                    <img
+                        src="./img/section3/section3-bg--2.svg"
+                        class="yellow-base"
+                        alt=""
+                    />
+                    <div class="bg"></div>
+                </div>
+
+                <div class="section3__slider">
+                    <div class="slider-inner">
+                        <ul class="slide-list">
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--1.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--2.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--3.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--4.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--5.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--6.png"
+                                    alt=""
+                                />
+                            </li>
+                        </ul>
+                        <ul class="slide-list" aria-hidden="true">
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--1.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--2.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--3.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--4.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--5.png"
+                                    alt=""
+                                />
+                            </li>
+                            <li class="slide-item">
+                                <img
+                                    src="./img/section3/slide-img--6.png"
+                                    alt=""
+                                />
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="slide-inner">
+                        <img src="./img/section3/section3-circle.svg" />
+                    </div>
+                </div>
+                <div class="section3__ticker">
+                    <div class="ticker-inner en">
+                        <span>LEGOLAND JAPAN</span>
+                        <span>LEGOLAND JAPAN</span>
+                        <span>LEGOLAND JAPAN</span>
+                        <span>LEGOLAND JAPAN</span>
+                        <span aria-hidden="true">LEGOLAND JAPAN</span>
+                        <span aria-hidden="true">LEGOLAND JAPAN</span>
+                        <span aria-hidden="true">LEGOLAND JAPAN</span>
+                        <span aria-hidden="true">LEGOLAND JAPAN</span>
+                    </div>
+                </div>
+            </section>
+            <section class="section4">
+                <div class="section4__head">
+                    <div class="section4__head--title">
+                        <h2 class="en">NEWS</h2>
+                        <p>お知らせ</p>
+                    </div>
+                    <div class="section4__head--btn">
+                        <a href="#">記事一覧</a>
+                    </div>
+                </div>
+
+                <div class="swiper section4__swiper">
+                    <div class="swiper-wrapper section4__swiper-wrapper">
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news1.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day1 en">
+                                        <h3>2025</h3>
+                                        <p>11.27</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            チケット価格の改訂についてリリースが公開されました
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news2.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day2 en">
+                                        <h3>2025</h3>
+                                        <p>11.11</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            クリスマス・ナイトのページが公開されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news3.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day3 en">
+                                        <h3>2025</h3>
+                                        <p>11.07</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            Build to
+                                            Giveのページが更新されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news4.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day4 en">
+                                        <h3>2025</h3>
+                                        <p>10.23</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            キッズカウントダウンのページが公開されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news5.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day5 en">
+                                        <h3>2025</h3>
+                                        <p>09.11</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            「ブルーイ」とあそぼう！のページが更新されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news1.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day1 en">
+                                        <h3>2025</h3>
+                                        <p>11.27</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            チケット価格の改訂についてリリースが公開されました
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news2.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day2 en">
+                                        <h3>2025</h3>
+                                        <p>11.11</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            クリスマス・ナイトのページが公開されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news3.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day3 en">
+                                        <h3>2025</h3>
+                                        <p>11.07</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            Build to
+                                            Giveのページが更新されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news4.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day4 en">
+                                        <h3>2025</h3>
+                                        <p>10.23</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            キッズカウントダウンのページが公開されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide section4__swiper__box">
+                            <div class="section4__swiper__inner">
+                                <div class="section4__swiper__img-hold">
+                                    <img
+                                        src="./img/section4/news5.png"
+                                        alt=""
+                                    />
+                                </div>
+                                <div class="news-text">
+                                    <div class="news-text__day day5 en">
+                                        <h3>2025</h3>
+                                        <p>09.11</p>
+                                    </div>
+                                    <div class="news-text__sentence">
+                                        <p>
+                                            「ブルーイ」とあそぼう！のページが更新されました。
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination section4__pagination"></div>
+                </div>
+            </section>
+            <section class="section5">
+                <div class="section5__container">
+                    <div class="section5__panel section5__panel--1">
+                        <div class="section5__block-stack"></div>
+                        <div class="section5__content">
+                            <div class="section5__content--left">
+                                <img
+                                    src="./img/section5/section5-left--1.png"
+                                    alt=""
+                                />
+                            </div>
+                            <div class="section5__content--right">
+                                <div class="section5__title">
+                                    <h2 class="en">PLAY</h2>
+                                    <h3>遊ぶ</h3>
+                                    <p class="section5__text">エリア</p>
+                                </div>
+                                <div class="section5__right--under">
+                                    <div class="slider-controls">
+                                        <div class="swiper-button-prev"></div>
+                                        <div class="swiper-button-next"></div>
+                                    </div>
+
+                                    <div class="swiper section5__swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--1.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    レゴ ニンジャゴー・ワールド
+                                                </p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--2.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>レゴ・シティ</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--3.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>ミニランド</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--4.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>パイレーツ・ジョア</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--5.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>ナイト・キングダム</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--6.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>ブリックトピア</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--7.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>ファクトリー</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/play/play--8.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>アドベンチャー</p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section5__panel section5__panel--2">
+                        <div class="section5__block-stack"></div>
+                        <div class="section5__content">
+                            <div class="section5__content--left">
+                                <img
+                                    src="./img/section5/section5-left--2.png"
+                                    alt=""
+                                />
+                            </div>
+                            <div class="section5__content--right">
+                                <div class="section5__title">
+                                    <h2 class="en">MAKE</h2>
+                                    <h3>作る</h3>
+                                    <p class="section5__text">エリア</p>
+                                </div>
+                                <div class="section5__right--under">
+                                    <div class="slider-controls">
+                                        <div class="swiper-button-prev"></div>
+                                        <div class="swiper-button-next"></div>
+                                    </div>
+                                    <div class="swiper section5__swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--1.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    リビルド・ザ・ワールド・センター
+                                                </p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--2.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    レインボー・デザイン・スタジオ
+                                                </p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--3.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    レゴ・クリエイティブ・ワークショップ
+                                                </p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--4.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>アニマルパラダイス</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--5.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>LEGO Galaxy Delivery</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--6.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>カラフル・ズー</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/make/make--7.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>Japan Traveler</p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section5__panel section5__panel--3">
+                        <div class="section5__block-stack"></div>
+                        <div class="section5__content">
+                            <div class="section5__content--left">
+                                <img
+                                    src="./img/section5/section5-left--3.png"
+                                    alt=""
+                                />
+                            </div>
+                            <div class="section5__content--right">
+                                <div class="section5__title">
+                                    <h2 class="en">STAY</h2>
+                                    <h3>泊まる</h3>
+                                    <p class="section5__text">エリア</p>
+                                </div>
+                                <div class="section5__right--under">
+                                    <div class="slider-controls">
+                                        <div class="swiper-button-prev"></div>
+                                        <div class="swiper-button-next"></div>
+                                    </div>
+                                    <div class="swiper section5__swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/stay/stay--1.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>レゴ ニンジャゴー</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/stay/stay--2.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>レゴフレンズ</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/stay/stay--3.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>アドベンチャー</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/stay/stay--4.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>キングダム</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/stay/stay--5.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>パイレーツ</p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section5__panel section5__panel--4">
+                        <div class="section5__block-stack"></div>
+                        <div class="section5__content">
+                            <div class="section5__content--left">
+                                <img
+                                    src="./img/section5/section5-left--4.png"
+                                    alt=""
+                                />
+                            </div>
+                            <div class="section5__content--right">
+                                <div class="section5__title">
+                                    <h2 class="en">EAT</h2>
+                                    <h3>食べる</h3>
+                                    <p class="section5__text">エリア</p>
+                                </div>
+                                <div class="section5__right--under">
+                                    <div class="slider-controls">
+                                        <div class="swiper-button-prev"></div>
+                                        <div class="swiper-button-next"></div>
+                                    </div>
+                                    <div class="swiper section5__swiper">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/eat/eat--1.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    ブリック・ハウス・バーガー
+                                                </p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/eat/eat--2.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    ナイト・テーブル・レストラン
+                                                </p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/eat/eat--3.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>彩 和食レストラン</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/eat/eat--4.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>チキン・ダイナー</p>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="image-container">
+                                                    <img
+                                                        src="./img/section5/eat/eat--5.png"
+                                                        alt=""
+                                                    />
+                                                    <div
+                                                        class="slide-arrow-box"
+                                                    >
+                                                        <span
+                                                            class="slider-arrow"
+                                                        ></span>
+                                                    </div>
+                                                </div>
+                                                <p>
+                                                    ファクトリー・サンドウィッチ・カンパニー
+                                                </p>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-pagination"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="scrolldown1"><span>Scroll</span></div>
+                </div>
+            </section>
+            <section class="section6">
+                <ul class="flex delayScroll">
+                    <li class="sns-post post--1">
+                        <img src="./img/section6/sns-post--1.png" alt="" />
+                    </li>
+                    <li class="sns-post post--2">
+                        <img src="./img/section6/sns-post--2.png" alt="" />
+                    </li>
+                    <li class="sns-post sns-block sns-block--1">
+                        <img src="./common/img/block/block.svg" alt="" />
+                    </li>
+                    <li class="sns-post sns-block sns-block--2">
+                        <img src="./common/img/block/block.svg" alt="" />
+                    </li>
+                    <li class="sns-post post--3">
+                        <img src="./img/section6/sns-post--3.png" alt="" />
+                    </li>
+                    <li class="sns-post post--4">
+                        <img src="./img/section6/sns-post--4.png" alt="" />
+                    </li>
+
+                    <li class="sns-post sns-block sns-block--3">
+                        <img src="./common/img/block/block.svg" alt="" />
+                    </li>
+                    <li class="sns-post post--5">
+                        <img src="./img/section6/sns-post--5.png" alt="" />
+                    </li>
+                    <li class="sns-post post--6">
+                        <img src="./img/section6/sns-post--6.png" alt="" />
+                    </li>
+                    <li class="sns-post sns-block sns-block--4">
+                        <img src="./common/img/block/block.svg" alt="" />
+                    </li>
+                    <li class="sns-post sns-block sns-block--5">
+                        <img src="./common/img/block/block.svg" alt="" />
+                    </li>
+                    <li class="sns-post sns-main">
+                        <img src="./img/section6/sns-card.svg" alt="" />
+                    </li>
+                    <li class="sns-post sns-block sns-block--6">
+                        <img src="./common/img/block/block.svg" alt="" />
+                    </li>
+                </ul>
+            </section>
+            <section class="section7">
+                <div class="section7__contents">
+                    <div class="section7__contents__left">
+                        <div class="section7__title">
+                            <h2 class="en">ACCESS</h2>
+                            <p>アクセス</p>
+                        </div>
+                        <div class="section7__sentence">
+                            <div class="section7__sentence__top">
+                                <h3>金城ふ頭駐車場の住所</h3>
+                                <div class="address">
+                                    <img
+                                        src="./img/section7/map-pin.svg"
+                                        alt=""
+                                    />
+                                    <p>名古屋市港区金城ふ頭二丁目７番地２</p>
+                                </div>
+                            </div>
+                            <div class="section7__sentence__under">
+                                <h3>
+                                    レゴランド・ジャパンの住所住所（駐車場はありません）
+                                </h3>
+                                <div class="address">
+                                    <img
+                                        src="./img/section7/map-pin.svg"
+                                        alt=""
+                                    />
+                                    <p>
+                                        〒455-8605
+                                        名古屋市港区金城ふ頭二丁目２番地１
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section7__contents__right">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3266.2450968335115!2d136.84125437590706!3d35.05061086435763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600378c76a4fdecd%3A0x676e6a6f576b0645!2sLEGOLAND%20Japan!5e0!3m2!1sja!2sjp!4v1771212435882!5m2!1sja!2sjp"
+                            style="border: 0"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="footer-deco">
+                <img src="./img/footer/footer-bg--1.svg" alt="" />
+            </div>
+
+            <div class="footer-body">
+                <div class="pattern-filter"></div>
+
+                <div class="section-top">
+                    <div class="inner inner__top">
+                        <div class="inner__box inner__box--01">
+                            <a href="#"
+                                ><img
+                                    src="./common/img/logo/logo.png"
+                                    alt="レゴランド・ジャパン"
+                            /></a>
+                            <div class="menu-sns">
+                                <a href="#"
+                                    ><img
+                                        src="./common/img/sns/youtube-w.svg"
+                                        alt=""
+                                /></a>
+                                <a href="#"
+                                    ><img
+                                        src="./common/img/sns/instagram-w.svg"
+                                        alt=""
+                                /></a>
+                                <a href="#"
+                                    ><img
+                                        src="./common/img/sns/facebook-w.svg"
+                                        alt=""
+                                /></a>
+                                <a href="#"
+                                    ><img src="./common/img/sns/x-w.svg" alt=""
+                                /></a>
+                            </div>
+                        </div>
+                        <div class="inner__box inner__box--02">
+                            <div>
+                                <h2><a href="">レゴランド・ジャパン</a></h2>
+                                <ul>
+                                    <li>
+                                        <a href="#">パークマップ</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">アトラクション</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">レストラン</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">ショップ</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">ワークショップ</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h2><a href="">シーライフ名古屋</a></h2>
+                                <ul>
+                                    <li><a href="">エリア紹介</a></li>
+                                    <li>
+                                        <a href="">シーライフの生き物たち</a>
+                                    </li>
+                                    <li><a href="">ショー・イベント</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="inner__box inner__box--03">
+                            <h2>ホテル</h2>
+                            <ul>
+                                <li><a href="#">宿泊プラン</a></li>
+                                <li><a href="#">客室のご案内</a></li>
+                                <li><a href="#">ホテルのご紹介</a></li>
+                                <li><a href="#">レストラン・ショップ</a></li>
+                            </ul>
+                        </div>
+                        <div class="inner__box inner__box--04">
+                            <h2>サービスガイド</h2>
+                            <ul>
+                                <li><a href="#">お知らせ</a></li>
+                                <li><a href="#">アクセス</a></li>
+                                <li><a href="#">営業時間</a></li>
+                                <li><a href="#">よくある質問</a></li>
+                                <li><a href="#">お問い合わせ</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-middle">
+                    <div class="inner inner__middle">
+                        <div class="footer-btn ticket">
+                            <a href="#"
+                                ><img
+                                    src="./common/img/footer-btn/ticket.svg"
+                                    alt=""
+                                />チケット購入</a
+                            >
+                        </div>
+                        <div class="footer-btn hotel">
+                            <a href="#"
+                                ><img
+                                    src="./common/img/footer-btn/hotel.svg"
+                                    alt=""
+                                />ホテル予約</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-bottom">
+                    <a href="#"
+                        ><img src="./common/img/banner/banner01.png" alt=""
+                    /></a>
+                    <a href="https://www.legoland.jp/"
+                        ><img src="./common/img/banner/banner02.png" alt=""
+                    /></a>
+                </div>
+            </div>
+            <div class="footer__support">
+                <div class="support__btn">
+                    <a href="#">企業情報・利用規約</a>
+                    <a href="#">ヘルプ・サポート</a>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2026 LEGOLAND Japan All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- js -->
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+        <script
+            type="text/javascript"
+            src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"
+        ></script>
+
+        <script src="./common/js/header.js"></script>
+        <script src="./js/index.js"></script>
+    </body>
+</html>

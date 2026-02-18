@@ -1,0 +1,31 @@
+// scss/index.scss
+
+@use '../common/scss/variables' as *; // <- variables を一番最初に読み込み、名前空間なしで使えるようにする
+@use '../common/scss/mixin';     
+
+// 2. リセット
+@use '../common/scss/common';
+
+//3.ベーススタイル
+@use '../common/scss/base';
+
+// 4. コンポーネント/パーツ
+@use 'parts';
+
+// ===========================================
+// D. ★ ページ固有のスタイル (Page-Specific) ★
+// ===========================================
+
+// ページ1のスタイル
+@use 'page1'; 
+
+// ページ2のスタイル
+@use 'page2'; 
+
+// ページ3のスタイル
+@use 'page3'; 
+
+// ページ4のスタイル
+@use 'page4'; 
+
+// ... 必要なだけ追加 ...

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_3" data-name="レイヤー 3" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 1160">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: rgba(255, 255, 255, .25);
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="285.98" cy="817.3" r="23.5"/>
+  <circle class="cls-1" cx="594.07" cy="1105.65" r="23.5"/>
+  <circle class="cls-1" cx="108.11" cy="1058.65" r="23.5"/>
+  <circle class="cls-1" cx="173.81" cy="396.14" r="23.5"/>
+  <circle class="cls-1" cx="583.66" cy="610.84" r="41.47"/>
+  <circle class="cls-1" cx="566.64" cy="260.06" r="34.5"/>
+  <circle class="cls-1" cx="56.42" cy="52.05" r="34.5"/>
+</svg>

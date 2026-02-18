@@ -1,0 +1,110 @@
+// _reset.scss
+
+// 1. グローバルな設定とボックスモデルの標準化
+// 全要素に 'border-box' を適用し、paddingとborderがwidth/heightに含まれるようにします。
+// これによりレイアウト計算が格段に簡単になります。
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+// 2. 基本的なボディとルートの設定
+body {
+    // マージンをリセット
+    margin: 0;
+    // デフォルトのフォント設定（プロジェクトに合わせて調整してください）
+    font-family:
+        -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+        sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    // スムーズなスクロールを有効にする（任意）
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    line-height: 1; // 行の高さを標準化
+}
+
+// 3. 要素のデフォルトマージン/パディングのリセット
+// 多くの要素（見出し、リスト、段落など）の上下マージンとパディングを削除します。
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+figure,
+figcaption,
+dl,
+dt,
+dd,
+ul,
+ol,
+menu,
+fieldset {
+    margin: 0;
+    padding: 0;
+}
+
+// 4. リストスタイルのリセット
+// リストからデフォルトのマーカーを削除します。
+ul,
+ol,
+menu {
+    list-style: none;
+}
+
+// 5. リンクのデフォルトスタイルを維持（または調整）
+a {
+    // デフォルトでは色と下線は維持し、必要に応じてスタイルを当てます。
+    // text-decoration: none; // 下線も消したい場合はコメントを外す
+    color: inherit; // 親要素から色を継承したい場合はコメントを外す
+    list-style: none;
+    text-decoration: none;
+}
+
+// 6. 画像とメディア要素
+// 画像が親要素を超えないようにし、ブロック要素として扱います。
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+    height: auto; // アスペクト比を維持
+}
+
+// 7. フォーム要素の統一
+// フォーム要素のマージンをリセットし、継承を改善します。
+input,
+button,
+textarea,
+select {
+    font: inherit; // フォントを親要素から継承
+    margin: 0; // マージンをリセット
+    // 必要に応じて追加のスタイル（例: border, padding）を適用
+}
+
+// 8. ボタン要素のスタイルリセット
+button {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+// 9. 継承の改善
+// table, pre, code などの要素でフォント設定を適切に継承させます。
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+pre,
+code,
+kbd,
+samp {
+    font-family: monospace, monospace;
+}

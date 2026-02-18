@@ -1,0 +1,59 @@
+@use "variables" as *; // 同じフォルダにある _variables.scss を読み込みます。
+
+// ===================================
+// メディアクエリ Mixins
+// ===================================
+// デスクトップ（1200px以下）
+@mixin xl {
+    @media screen and (max-width: ($breakpoint-xl)) {
+        @content;
+    }
+}
+
+// タブレット横（1024px以下）
+@mixin lg {
+    @media screen and (max-width: ($breakpoint-lg)) {
+        @content;
+    }
+}
+
+// タブレット縦（768px以下）
+@mixin md {
+    @media screen and (max-width: ($breakpoint-md)) {
+        @content;
+    }
+}
+
+// スマートフォン（599px以下）
+@mixin sp {
+    @media screen and (max-width: ($breakpoint-sp)) {
+        @content;
+    }
+}
+// ===================================
+// Flexbox Mixins
+// ===================================
+
+// --- Flexboxコンテナ (親要素) ---
+// @include flex(justify-content, align-items, flex-direction);
+// デフォルト: 横並びで中央揃え (justify: center, align: center, direction: row)
+@mixin flex($justify: center, $align: center, $direction: row) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    flex-direction: $direction;
+}
+
+// --- Flexアイテム (子要素) ---
+
+// @include flex-item(成長比率, 縮小比率, 基準幅, 並び順);
+@mixin flex-item($grow: 0, $shrink: 0, $basis: auto, $order: 0) {
+    flex: $grow $shrink $basis;
+    order: $order;
+}
+
+// --- 特定のアイテムの垂直配置を上書きする Mixin ---
+// @include align-self(値);
+@mixin align-self($value: center) {
+    align-self: $value;
+}

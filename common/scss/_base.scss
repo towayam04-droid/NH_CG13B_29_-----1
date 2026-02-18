@@ -1,0 +1,1021 @@
+@use "variables" as *;
+@use "mixin" as *;
+
+// ===================================
+// ベーススタイル
+// ===================================
+
+html {
+    font-size: 62.5%; /* 10px */
+}
+
+body {
+    background-color: $color6;
+    font-family: "hiragino-kaku-gothic-pron", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.6rem;
+
+    .no-scroll {
+        overflow: hidden;
+    }
+
+    .en {
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .bg-container {
+        line-height: 0;
+        margin-bottom: -1px;
+        img {
+            width: 100%;
+        }
+    }
+}
+
+// ===================================
+// ヘッダー / ナビゲーション
+// ===================================
+
+.header {
+    width: 100%;
+    padding: 3.125vw 3.125vw 0 3.125vw; // 40px
+    position: fixed;
+    z-index: 20000000;
+
+    @include md {
+        padding: 24px 24px 0 24px;
+    }
+
+    &__container {
+        @include flex(space-between, center);
+
+        a {
+            img {
+                max-width: 12.5vw; // 160px
+                width: 100%;
+                @include md {
+                    max-width: 120px;
+                }
+            }
+        }
+
+        .openbtn {
+            position: fixed;
+            right: 3.125vw; // 40px
+            background: $color4;
+            cursor: pointer;
+            width: 5vw; // 64px
+            height: 5vw; // 64px
+            border-radius: 0.390625vw; // 5px
+            z-index: 9999;
+
+            @include md {
+                width: 48px;
+                height: 48px;
+                right: 24px;
+            }
+
+            &::after {
+                content: "Menu";
+                position: absolute;
+                bottom: 0.625vw; // 8px
+                left: 50%;
+                transform: translateX(-50%);
+                color: #fff;
+                font-size: 0.9rem;
+                font-weight: bold;
+                text-transform: uppercase;
+                line-height: 1;
+
+                @include md {
+                    font-size: 0.7rem;
+                    bottom: 4px;
+                }
+            }
+
+            span {
+                display: inline-block;
+                transition: all 0.4s;
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+                width: 2.734375vw; // 35px
+                height: 0.3125vw; // 4px
+                border-radius: 0.390625vw; // 5px
+                background: #fff;
+
+                @include md {
+                    width: 24px;
+                    height: 3px;
+                }
+
+                &:nth-of-type(1) {
+                    top: 1.09375vw; // 14px
+                    @include md {
+                        top: 10px;
+                    }
+                }
+
+                &:nth-of-type(2) {
+                    top: 1.875vw; // 24px
+                    @include md {
+                        top: 18px;
+                    }
+                }
+
+                &:nth-of-type(3) {
+                    top: 2.65625vw; // 34px
+                    @include md {
+                        top: 26px;
+                    }
+                }
+            }
+
+            &.active {
+                &::after {
+                    content: "Close";
+                }
+                span {
+                    &:nth-of-type(1) {
+                        top: 1.875vw;
+                        transform: translateX(-50%) rotate(-45deg);
+                        @include lg {
+                            top: 18px;
+                        }
+                    }
+                    &:nth-of-type(2) {
+                        opacity: 0;
+                    }
+                    &:nth-of-type(3) {
+                        top: 1.875vw;
+                        transform: translateX(-50%) rotate(45deg);
+                        @include lg {
+                            top: 18px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.4);
+        z-index: 997;
+        opacity: 0;
+        visibility: hidden;
+        transition:
+            opacity 0.8s ease,
+            visibility 0.8s ease;
+
+        &.is-active {
+            opacity: 1;
+            visibility: visible;
+        }
+    }
+
+    #g-nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 50%;
+        height: 100vh;
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        transition:
+            opacity 0.8s,
+            visibility 0.8s;
+        pointer-events: none;
+
+        @include sp {
+            width: 100%;
+        }
+
+        &.panelactive {
+            opacity: 1;
+            visibility: visible;
+            transition: none;
+            pointer-events: auto;
+
+            .menu-bg-left,
+            .menu-bg-right {
+                transform: translateY(0);
+            }
+            .menu-content {
+                opacity: 1;
+                transition: opacity 0.6s 0.4s;
+            }
+        }
+
+        .menu-bg {
+            position: absolute;
+            top: 0;
+            width: 51%;
+            height: 100vh;
+            background: $color6;
+            transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+            z-index: 1;
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 100%;
+                height: 1.171875vw; // 15px
+                background-image: linear-gradient(
+                    to right,
+                    $color6 0px,
+                    $color6 1.5625vw,
+                    transparent 1.5625vw,
+                    transparent 2.34375vw
+                );
+                background-size: 2.34375vw 1.171875vw;
+                background-repeat: repeat-x;
+                z-index: 5;
+            }
+
+            &-left {
+                left: 0;
+                top: 0;
+                transform: translateY(-110%);
+                &::after {
+                    bottom: -1.171875vw;
+                    background-position: 0px center;
+                }
+            }
+            &-right {
+                right: 0;
+                top: 0;
+                transform: translateY(110%);
+                &::after {
+                    top: -1.171875vw;
+                    background-position: 1.171875vw center;
+                }
+            }
+        }
+
+        .menu-content {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            z-index: 2;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+            opacity: 0;
+            transition: opacity 0.3s;
+
+            .menu-reserve {
+                text-align: center;
+                padding-top: 12.5vw; // 160px
+                padding-bottom: 2.5vw; // 32px
+                @include lg {
+                    padding-top: 120px;
+                    padding-bottom: 24px;
+                }
+
+                &-btn {
+                    @include flex(center, center);
+                    gap: 1.25vw;
+                    padding-top: 1.25vw;
+                    @include md {
+                        gap: 8px;
+                    }
+                    @include sp {
+                        gap: 16px;
+                        padding-top: 16px;
+                    }
+
+                    a {
+                        @include flex(center, center);
+                        max-width: 15.625vw; // 200px
+                        width: 100%;
+                        height: 4.375vw; // 56px
+                        background-color: $color1;
+                        color: $color5;
+                        border-radius: 0.390625vw;
+                        @include lg {
+                            max-width: 160px;
+                            height: 48px;
+                        }
+                        @include md {
+                            max-width: 140px;
+                            height: 40px;
+                            font-size: 1.2rem;
+                        }
+                        @include sp {
+                            max-width: 160px;
+                            height: 48px;
+                            font-size: 1.6rem;
+                        }
+                    }
+                }
+            }
+
+            .accordion-area {
+                list-style: none;
+                max-width: 32.5vw; // 416px
+                width: 100%;
+                margin: 0 auto;
+                background-color: $color5;
+                border-radius: 0.390625vw;
+                @include lg {
+                    max-width: 336px;
+                }
+                @include md {
+                    max-width: 288px;
+                }
+                @include sp {
+                    max-width: 336px;
+                }
+
+                li:not(:last-child) {
+                    border-bottom: 0.15625vw dotted $color4;
+                }
+
+                .accordion-title {
+                    position: relative;
+                    cursor: pointer;
+                    font-size: 1.6rem;
+                    padding: 1.25vw 2.5vw;
+                    transition: all 0.5s ease;
+                    @include lg {
+                        font-size: 1.4rem;
+                    }
+                    @include sp {
+                        font-size: 1.3rem;
+                        padding: 12px;
+                    }
+
+                    &:not(:last-child) {
+                        &::before,
+                        &::after {
+                            position: absolute;
+                            content: "";
+                            width: 1.171875vw;
+                            height: 0.15625vw;
+                            background-color: #333;
+                            top: 50%;
+                            right: 1.171875vw;
+                            transform-origin: center;
+                            transition: transform 0.3s ease-in-out;
+                        }
+                        &::before {
+                            transform: translateY(-50%) rotate(0deg);
+                        }
+                        &::after {
+                            transform: translateY(-50%) rotate(90deg);
+                        }
+                        &.close {
+                            &::before {
+                                transform: translateY(-50%) rotate(135deg);
+                            }
+                            &::after {
+                                transform: translateY(-50%) rotate(225deg);
+                            }
+                        }
+                    }
+                }
+
+                .accordion-box {
+                    display: none;
+                    margin: 0 2.5vw 0.625vw 2.5vw;
+                    p {
+                        font-size: 1.3rem;
+                        padding-bottom: 0.625vw;
+                        @include sp {
+                            padding-bottom: 8px;
+                        }
+                    }
+                }
+            }
+
+            .menu-banner {
+                padding-top: 0.625vw;
+                a img {
+                    max-width: 32.5vw;
+                    width: 100%;
+                    margin: 0.625vw auto 0;
+                    border-radius: 0.78125vw;
+                    @include lg {
+                        max-width: 336px;
+                    }
+                    @include md {
+                        max-width: 288px;
+                    }
+                    @include sp {
+                        max-width: 336px;
+                        margin-top: 12px;
+                    }
+                }
+            }
+
+            .menu-sns {
+                @include flex(space-between, center);
+                padding-top: 3.125vw;
+                max-width: 25vw;
+                margin: 0 auto;
+                @include lg {
+                    padding-top: 24px;
+                    max-width: 280px;
+                }
+                @include md {
+                    max-width: 240px;
+                    padding-top: 16px;
+                }
+                @include sp {
+                    max-width: 320px;
+                    padding-top: 40px;
+                }
+
+                a {
+                    max-width: 2.5vw;
+                    width: 100%;
+                    @include lg {
+                        max-width: 24px;
+                    }
+                    @include md {
+                        max-width: 20px;
+                    }
+                    @include sp {
+                        max-width: 32px;
+                    }
+                }
+            }
+
+            .menu-service {
+                padding-top: 3.125vw;
+                padding-bottom: 12.5vw;
+                @include lg {
+                    padding-top: 24px;
+                    padding-bottom: 80px;
+                }
+                @include md {
+                    padding-bottom: 0;
+                }
+                @include sp {
+                    padding-bottom: 80px;
+                }
+
+                a {
+                    display: block;
+                    margin: 0 auto 1.25vw;
+                    text-align: center;
+                    width: 25vw;
+                    background-color: $color5;
+                    padding: 0.46875vw 0;
+                    border-radius: 7.8125vw;
+                    @include lg {
+                        width: 280px;
+                        padding: 4px 0;
+                        font-size: 1.4rem;
+                    }
+                    @include sp {
+                        width: 320px;
+                        padding: 6px 0;
+                        font-size: 1.6rem;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// ===================================
+// フッター
+// ===================================
+
+.footer {
+    width: 100%;
+
+    margin-top: -1.5625vw; // -20px
+
+    // --- 1. 凸凹エリア ---
+
+    .footer-deco {
+        position: relative; // ★重ねるために必要
+
+        line-height: 0;
+
+        width: 100%;
+
+        background-color: transparent;
+
+        // 緑色の画像（土台）
+
+        img {
+            width: 100%;
+
+            height: auto;
+
+            vertical-align: bottom;
+        }
+
+        // ★★★ 凸凹の上にパターンを重ねる処理 ★★★
+
+        &::after {
+            content: "";
+
+            position: absolute;
+
+            top: 0;
+
+            left: 0;
+
+            width: 100%;
+
+            height: 100%;
+
+            // 1. パターン設定
+
+            background-image: url("../img/footer/footer-bg.svg");
+
+            background-repeat: repeat;
+
+            background-size: cover;
+
+            opacity: 0.05; // 濃さも合わせる
+
+            // 2. 位置合わせ
+
+            background-position: bottom left;
+
+            // 3. 画像の形に切り抜く（マスク）
+
+            -webkit-mask-image: url("../img/footer/footer-bg--1.svg");
+
+            mask-image: url("../img/footer/footer-bg--1.svg");
+
+            -webkit-mask-size: 100% 100%; // 画像サイズに合わせる
+
+            mask-size: 100% 100%;
+
+            -webkit-mask-repeat: no-repeat;
+
+            mask-repeat: no-repeat;
+
+            pointer-events: none; // クリックの邪魔をしない
+        }
+    }
+
+    // --- 2. メインエリア ---
+
+    .footer-body {
+        position: relative;
+
+        width: 100%;
+
+        margin-top: -0.15625vw; // -2px
+
+        // パターンフィルター
+
+        .pattern-filter {
+            position: absolute;
+
+            top: 0;
+
+            left: 0;
+
+            width: 100%;
+
+            height: 100%;
+
+            background-image: url("../img/footer/footer-bg.svg");
+
+            background-repeat: repeat;
+
+            background-size: cover;
+
+            // ★位置合わせ
+
+            background-position: top left;
+
+            opacity: 0.05;
+
+            z-index: 1;
+
+            pointer-events: none;
+        }
+
+        // 各セクション
+
+        .section-top,
+        .section-middle,
+        .section-bottom {
+            position: relative;
+
+            background-color: $color12;
+
+            .inner {
+                position: relative;
+
+                z-index: 5;
+            }
+        }
+
+        .inner__top {
+            @include flex(space-between, stretch);
+
+            color: $color5;
+
+            white-space: nowrap;
+
+            max-width: 80vw; // 1024px
+
+            margin: 0 auto;
+
+            padding-bottom: 3.125vw; // 40px
+
+            padding-top: 7vw; // 40px
+
+            // --- PC/タブレット用Grid設定 ---
+
+            @include lg {
+                display: grid;
+
+                grid-template-columns: 240px auto auto;
+
+                grid-template-rows: auto auto;
+
+                row-gap: 24px;
+                column-gap: 40px;
+                max-width: fit-content;
+
+                padding-top: 40px;
+
+                margin: 0 auto;
+            }
+
+            @include md {
+                grid-template-columns: 160px 1fr 1fr;
+
+                row-gap: 24px;
+
+                padding-top: 120px;
+            }
+
+            @include sp {
+                max-width: 528px;
+                margin: 0 24px;
+            }
+
+            a {
+                display: block;
+            }
+
+            h2 {
+                font-size: 2rem;
+
+                margin-bottom: 2.5vw; // 32px
+
+                @include md {
+                    font-size: 1.6rem;
+
+                    margin-bottom: 24px;
+                }
+            }
+
+            li {
+                font-size: 1.3rem;
+
+                a {
+                    margin-bottom: 1.25vw; // 16px
+                    @include sp {
+                        margin-bottom: 8px;
+                    }
+                }
+            }
+
+            // --- ボックス共通設定 ---
+
+            .inner__box {
+                width: 100%;
+
+                border-left: 0.15625vw solid rgba(255, 255, 255, 0.4); // 2px
+
+                padding-left: 1.875vw; // 24px
+
+                margin-left: 1.875vw; // 24px
+
+                &:first-child {
+                    border-left: none;
+
+                    margin-left: 0;
+
+                    padding-left: 0;
+                }
+
+                @include lg {
+                    width: auto;
+
+                    margin-left: 0;
+                }
+
+                @include sp {
+                    width: 100%;
+
+                    margin-left: 0;
+
+                    border-left: none;
+
+                    padding-left: 0;
+                }
+            }
+
+            // --- SP時：3段（1段目:01 / 2段目:02 / 3段目:03,04） ---
+
+            @include sp {
+                display: grid;
+
+                grid-template-columns: 1fr 1fr;
+
+                grid-template-rows: auto auto auto;
+
+                row-gap: 40px;
+
+                column-gap: 0;
+            }
+
+            // --- 個別ボックス制御 ---
+
+            .inner__box--01 {
+                a img {
+                    // 192px
+
+                    width: 100%;
+                    @include sp {
+                        max-width: 64vw;
+                    }
+                }
+
+                .menu-sns {
+                    @include flex(space-between, center);
+
+                    padding-top: 3.75vw; // 48px
+
+                    max-width: 15vw; // 192px
+
+                    @include md {
+                        max-width: 160px;
+                    }
+                    @include sp {
+                        padding-top: 24px;
+                    }
+
+                    a {
+                        max-width: 1.875vw; // 24px
+
+                        width: 100%;
+
+                        @include md {
+                            max-width: 16px;
+                        }
+                    }
+                }
+
+                @include lg {
+                    grid-column: 1 / 2;
+
+                    grid-row: 1 / 2;
+                }
+
+                @include sp {
+                    grid-column: 1 / 3;
+
+                    grid-row: 1 / 2;
+
+                    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+                    padding-bottom: 2.5vw; // 32px
+                }
+            }
+
+            .inner__box--02 {
+                @include flex(start, start);
+
+                gap: 2.5vw; // 32px
+
+                @include lg {
+                    grid-column: 2 / 4;
+
+                    grid-row: 1 / 2;
+                }
+
+                @include md {
+                    margin-left: 24px;
+
+                    gap: 24px;
+                }
+
+                @include sp {
+                    grid-column: 1 / 3;
+
+                    grid-row: 2 / 3;
+
+                    flex-direction: column;
+
+                    margin-left: 0;
+
+                    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+                    padding-bottom: 2.5vw; // 32px
+                }
+            }
+
+            .inner__box--03 {
+                @include lg {
+                    grid-column: 2 / 3;
+
+                    grid-row: 2 / 3;
+                }
+
+                @include md {
+                    margin-left: 24px;
+                }
+
+                @include sp {
+                    grid-column: 1 / 2;
+
+                    grid-row: 3 / 4;
+
+                    margin-left: 0;
+
+                    border-right: 1px solid rgba(255, 255, 255, 0.2);
+
+                    padding-right: 0.78125vw; // 10px
+                }
+            }
+
+            .inner__box--04 {
+                @include lg {
+                    grid-column: 3 / 4;
+
+                    grid-row: 2 / 3;
+                }
+
+                @include sp {
+                    grid-column: 2 / 3;
+
+                    grid-row: 3 / 4;
+
+                    padding-left: 1.5625vw; // 20px
+                }
+            }
+        }
+
+        .section-middle {
+            background-color: #1a7700;
+
+            padding: 3.75vw 0; // 48px
+
+            @include md {
+                padding: 24px 0;
+            }
+
+            @include sp {
+                margin-left: 0;
+            }
+
+            .inner__middle {
+                @include flex(center, center);
+
+                gap: 1.25vw; // 16px
+
+                .footer-btn {
+                    max-width: 18.75vw; // 240px
+
+                    width: 100%;
+
+                    height: 5.625vw; // 72px
+
+                    border-radius: 0.390625vw; // 5px
+
+                    border: 0.15625vw solid $color5; // 2px
+
+                    @include flex(center, center);
+
+                    @include md {
+                        max-width: 200px;
+
+                        height: 56px;
+
+                        border: 1px solid $color5;
+                    }
+                    @include sp {
+                        max-width: 160px;
+                        height: 48px;
+                    }
+
+                    a {
+                        @include flex(center, center);
+
+                        gap: 1.25vw; // 16px
+
+                        color: $color5;
+                        @include sp {
+                            font-size: 1.3rem;
+                        }
+                    }
+                    img {
+                        max-width: 24px;
+                    }
+                }
+
+                .ticket {
+                    background-color: $color1;
+                }
+
+                .hotel {
+                    background-color: $color8;
+                }
+            }
+        }
+
+        .section-bottom {
+            background-color: $color12;
+
+            @include flex(center, center);
+
+            gap: 1.25vw; // 16px
+
+            padding: 3.125vw 0 1.875vw; // 40px, 24px
+
+            @include md {
+                padding: 32px 0 16px;
+            }
+
+            a {
+                max-width: 27.578125vw; // 353px
+
+                width: 100%;
+
+                border-radius: 0.78125vw; // 10px
+
+                @include md {
+                    max-width: 240px;
+                }
+                @include sp {
+                    max-width: 200px;
+                }
+            }
+        }
+    }
+
+    .footer__support {
+        z-index: 100;
+
+        .support__btn {
+            @include flex(center, center);
+
+            gap: 1.25vw; // 16px
+
+            background-color: #1a7700;
+
+            padding: 1.875vw 0; // 24px
+
+            @include md {
+                padding: 16px 0;
+            }
+
+            a {
+                color: $color5;
+
+                background-color: #64926e;
+
+                padding: 1.09375vw 2.03125vw; // 14px, 26px
+
+                border-radius: 0.390625vw; // 5px
+
+                @include md {
+                    font-size: 1.2rem;
+
+                    padding: 10px 20px;
+                }
+            }
+        }
+
+        .copyright {
+            text-align: center;
+
+            color: #1a7700;
+
+            background-color: #104b00;
+
+            padding: 1.5625vw 0; // 20px
+
+            font-size: 1.2rem;
+
+            @include md {
+                font-size: 1rem;
+
+                padding: 16px 0;
+            }
+        }
+    }
+}
